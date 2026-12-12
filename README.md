@@ -12,8 +12,9 @@ docs/          the Markdown pages
     linux/     Linux guides and reference
     web/       frontend and deployment guides
 public/        files copied as-is (the site avatar)
-docs.json      site title, language, nav, footer, outline
-sidebar.json   the navigation tree
+config/
+  docs.json    site settings, nav, UI labels, outline
+  sidebar.json the navigation tree
 dist/          the generated site (git ignored)
 ```
 

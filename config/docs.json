@@ -2,15 +2,15 @@
   "title": "Fovlin Blog",
   "description": "Fovlin Blog",
   "lang": "zh-CN",
-  "base": "/",
   "src_dir": "docs",
   "out_dir": "dist",
   "public_dir": "public",
   "clean_urls": true,
   "site_url": "https://fovlin.com",
+  "sidebar_file": "config/sidebar.json",
   "sitemap": true,
-  "sidebar_file": "sidebar.json",
   "logo": "/sufox.png",
+  "favicon": "/sufox.png",
   "appearance": "dark",
   "nav": [
     {
@@ -19,7 +19,8 @@
     },
     {
       "text": "Docs",
-      "link": "/notes/welcome/"
+      "link": "/notes/welcome",
+      "active_match": "/notes"
     }
   ],
   "social_links": [
@@ -39,16 +40,29 @@
       "label": "Acovia"
     }
   ],
-  "footer": {
-    "message": "使用 docs-go 构建",
-    "copyright": "Copyright © 2026 Fovlin"
+  "ui": {
+    "skip_to_content": "跳到正文",
+    "menu": "菜单",
+    "page_menu": "页面菜单",
+    "theme": "切换主题",
+    "edit_page": "编辑此页",
+    "last_updated": "最后更新",
+    "not_found_title": "页面未找到",
+    "not_found_text": "你要找的页面不存在或已移动。",
+    "back_home": "返回首页",
+    "copy": "复制",
+    "copied": "已复制"
   },
   "outline": {
-    "label": "On this page",
+    "label": "本页目录",
     "level": [
       2,
       3
     ]
   },
-  "prev_next": true
+  "edit_link": "",
+  "last_updated": true,
+  "prev_next": true,
+  "prev_text": "上一页",
+  "next_text": "下一页"
 }

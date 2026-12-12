@@ -11,7 +11,7 @@ Fovlin，化学生，JavaScript 与 Go 学习者，二次元爱好者，喜欢�
 
 ## 项目
 
-- [docs-go](https://github.com/fovlin/next-index)：Go 语言编写的极简的静态站点生成器模板。
+- [docs-go](https://github.com/fovlin/docs-go)：Go 语言编写的极简静态站点生成器。
 - [next-index](https://github.com/fovlin/next-index)：Go 语言编写的新一代文件索引服务器，实现了更便捷的文件分发功能。
 - [mc-saver](https://github.com/fovlin/mc-saver)：使用 Go 语言编写的 MC 存档备份工具，可使用 Json 编写备份规则，进行选择性自定义备份。
 - [acovia](https://acovia.net)：更新激进的原版中世纪风格服务器，启用正版验证，支持基岩版；[存档公开](https://repo.acovia.net/resources/vmcs/)。
