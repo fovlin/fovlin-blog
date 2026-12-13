@@ -113,7 +113,7 @@ main {
   align-items: center;
   gap: 56px;
   max-width: 960px;
-  padding: clamp(72px, 13vh, 140px) 0 clamp(64px, 9vh, 96px);
+  padding: 64px 0 72px;
 }
 
 .hero-avatar {
@@ -380,7 +380,6 @@ html.js.is-ready .loader {
   .site-header { padding: 16px 20px; }
   .site-nav { gap: 16px; }
   main { padding: 0 20px; }
-  .hero { padding-top: 64px; }
   .actions { flex-direction: column; align-items: stretch; }
   .button { width: 100%; }
   .project-grid { grid-template-columns: 1fr; }
