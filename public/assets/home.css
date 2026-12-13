@@ -117,10 +117,9 @@ main {
 }
 
 .hero-avatar {
-  width: clamp(112px, 18vw, 168px);
-  height: clamp(112px, 18vw, 168px);
-  border: 1px solid var(--line-strong);
-  border-radius: 28px;
+  width: clamp(160px, 22vw, 240px);
+  height: clamp(160px, 22vw, 240px);
+  border-radius: 34px;
   object-fit: cover;
   animation: rise 0.7s 0.12s ease both;
 }
