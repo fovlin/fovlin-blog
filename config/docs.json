@@ -1,12 +1,12 @@
 {
-  "title": "Fovlin Blog",
-  "description": "Fovlin Blog",
+  "title": "Fovlin",
+  "description": "Fovlin 的个人站点：Linux 与 Web 文档。",
   "lang": "zh-CN",
   "src_dir": "docs",
   "out_dir": "dist",
   "public_dir": "public",
   "clean_urls": true,
-  "site_url": "https://fovlin.com",
+  "site_url": "https://sufox.net",
   "sidebar_file": "config/sidebar.json",
   "sitemap": true,
   "logo": "/sufox.png",
@@ -14,11 +14,11 @@
   "appearance": "dark",
   "nav": [
     {
-      "text": "Home",
+      "text": "首页",
       "link": "/"
     },
     {
-      "text": "Docs",
+      "text": "文档",
       "link": "/notes/welcome",
       "active_match": "/notes"
     }

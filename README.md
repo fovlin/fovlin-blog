@@ -1,17 +1,20 @@
 # fovlin-blog
 
-Personal documentation site, built with [docs-go](https://github.com/fovlin/docs-go).
+Personal site and documentation, built with [docs-go](https://github.com/fovlin/docs-go).
 No Node.js, no bundler: one Go binary reads the Markdown and writes static HTML.
 
 ## Layout
 
 ```text
 docs/          the Markdown pages
-  index.md     the home page
+  index.md     fallback for the root page
   notes/       documentation pages
     linux/     Linux guides and reference
     web/       frontend and deployment guides
-public/        files copied as-is (the site avatar)
+public/
+  index.html   static home page, copied over the generated root
+  assets/      home page styles
+  sufox.png    avatar and favicon
 config/
   docs.json    site settings, nav, UI labels, outline
   sidebar.json the navigation tree

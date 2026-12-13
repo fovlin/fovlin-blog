@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Fovlin | 个人主页</title>
+  <meta name="description" content="Fovlin，化学生，JavaScript 与 Go 学习者，二次元爱好者，喜欢音乐、计算机与 Minecraft。">
+  <meta name="theme-color" content="#101010">
+  <meta property="og:title" content="Fovlin">
+  <meta property="og:description" content="化学生，JavaScript 与 Go 学习者，二次元爱好者。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sufox.net/">
+  <meta property="og:image" content="https://sufox.net/sufox.png">
+  <link rel="icon" href="/sufox.png">
+  <link rel="stylesheet" href="/assets/home.css?v=1">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+
+      window.setTimeout(function () { root.classList.add("is-ready"); }, 8000);
+
+      function reveal() {
+        root.classList.add("is-ready");
+      }
+
+      function waitForAssets() {
+        var fonts = document.fonts ? document.fonts.ready.catch(function () { }) : Promise.resolve();
+        var loaded = new Promise(function (resolve) {
+          if (document.readyState === "complete") resolve();
+          else window.addEventListener("load", resolve, { once: true });
+        });
+        var timeout = new Promise(function (resolve) {
+          window.setTimeout(resolve, 6000);
+        });
+        Promise.race([Promise.all([fonts, loaded]), timeout]).then(reveal, reveal);
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", waitForAssets, { once: true });
+      } else {
+        waitForAssets();
+      }
+    })();
+  </script>
+</head>
+
+<body>
+  <div class="loader" aria-hidden="true">
+    <img src="/sufox.png" alt="" width="34" height="34">
+    <span>Fovlin</span>
+    <i class="loader-dot"></i>
+  </div>
+
+  <div id="page">
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Fovlin 首页">
+        <img src="/sufox.png" alt="" width="34" height="34">
+        <span>Fovlin</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="/" aria-current="page">首页</a>
+        <a href="/notes/welcome">文档</a>
+        <a href="https://github.com/fovlin" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://b23.tv/gOLGiGq" target="_blank" rel="noopener">Bilibili</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">CHEMISTRY STUDENT · JAVASCRIPT · GO · ANIME</p>
+          <h1>Fovlin</h1>
+          <p class="lead">化学生，JavaScript 与 Go 学习者，二次元爱好者。<br>喜欢音乐、计算机与 Minecraft。</p>
+
+          <div class="actions">
+            <a class="button button-primary" href="#projects">查看项目</a>
+            <a class="button" href="/notes/welcome">阅读文档</a>
+            <a class="button" href="https://github.com/fovlin" target="_blank" rel="noopener">GitHub</a>
+          </div>
+
+          <p class="meta">Fovlin · Personal site · sufox.net</p>
+        </div>
+        <img class="hero-avatar" src="/sufox.png" alt="Fovlin 头像" width="320" height="320">
+      </section>
+
+      <section class="project" id="projects" aria-labelledby="projects-title">
+        <h2 class="section-label" id="projects-title">项目</h2>
+        <div class="project-grid">
+          <a class="project-tile" href="https://github.com/fovlin/docs-go" target="_blank" rel="noopener">
+            <span class="project-kicker">GO · STATIC SITE</span>
+            <h3>docs-go</h3>
+            <p>用 Go 编写的极简静态站点生成器，这个站点就是它构建的。</p>
+          </a>
+          <a class="project-tile" href="https://github.com/fovlin/next-index" target="_blank" rel="noopener">
+            <span class="project-kicker">GO · FILE INDEX</span>
+            <h3>next-index</h3>
+            <p>新一代文件索引服务器，让文件分发更简单。</p>
+          </a>
+          <a class="project-tile" href="https://github.com/fovlin/mc-saver" target="_blank" rel="noopener">
+            <span class="project-kicker">GO · MINECRAFT BACKUP</span>
+            <h3>mc-saver</h3>
+            <p>按规则选择性备份 Minecraft 世界存档。</p>
+          </a>
+          <a class="project-tile" href="https://acovia.net" target="_blank" rel="noopener">
+            <span class="project-kicker">MINECRAFT SERVER</span>
+            <h3>Acovia</h3>
+            <p>原版中世纪生存服务器，正版验证，公开存档。</p>
+          </a>
+          <a class="project-tile" href="https://github.com/fovlin/fcitx5-theme-acovia" target="_blank" rel="noopener">
+            <span class="project-kicker">FCITX5 · THEME</span>
+            <h3>fcitx5-theme-acovia</h3>
+            <p>仿照 GNOME 风格的 fcitx5 输入法主题。</p>
+          </a>
+          <a class="project-tile" href="https://github.com/fovlin/obsidian-acovia-theme" target="_blank" rel="noopener">
+            <span class="project-kicker">OBSIDIAN · THEME</span>
+            <h3>obsidian-acovia-theme</h3>
+            <p>与本站同配色的 Obsidian 主题，适合长时间写作。</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="links" aria-label="联系方式">
+        <h2 class="section-label">联系</h2>
+        <a class="link-row" href="mailto:fovlin@163.com">
+          <span class="num">01</span>
+          <span class="link-text"><strong>邮箱</strong><small>fovlin@163.com</small></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="link-row" href="https://qm.qq.com/q/uvrNnH4bmg" target="_blank" rel="noopener">
+          <span class="num">02</span>
+          <span class="link-text"><strong>QQ</strong><small>339853356</small></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="link-row" href="https://b23.tv/gOLGiGq" target="_blank" rel="noopener">
+          <span class="num">03</span>
+          <span class="link-text"><strong>Bilibili</strong><small>视频与日常</small></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="link-row" href="https://github.com/fovlin" target="_blank" rel="noopener">
+          <span class="num">04</span>
+          <span class="link-text"><strong>GitHub</strong><small>fovlin</small></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="link-row" href="https://acovia.net" target="_blank" rel="noopener">
+          <span class="num">05</span>
+          <span class="link-text"><strong>Acovia</strong><small>工作室与 Minecraft 服务器</small></span>
+          <span class="arrow">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Fovlin</span>
+      <span>使用 <a href="https://github.com/fovlin/docs-go">docs-go</a> 构建</span>
+    </footer>
+  </div>
+</body>
+
+</html>
