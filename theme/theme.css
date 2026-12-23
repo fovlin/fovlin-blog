@@ -1,5 +1,8 @@
 :root {
-	--bg: linear-gradient(#0000004c, #0000004c), url("./bg.webp") center / cover no-repeat fixed #0f0f0f;
+	--bg-color: #0f0f0f;
+	--bg-image: linear-gradient(#0000004c, #0000004c), url("./bg.webp");
+	--bg-position: 68% center;
+	--bg: var(--bg-color);
 	--bg-elev: light-dark(#efefefeb, #1f1f1feb);
 	--surface: light-dark(#efefefc7, #1f1f1faf);
 	--surface-2: light-dark(#f7f7f7c7, #cfcfcf1f);
@@ -28,6 +31,19 @@
 }
 
 @media screen {
+	body::before {
+		content: "";
+		position: fixed;
+		inset: 0;
+		z-index: -1;
+		background-color: var(--bg-color);
+		background-image: var(--bg-image);
+		background-position: var(--bg-position);
+		background-size: cover;
+		background-repeat: no-repeat;
+		pointer-events: none;
+	}
+
 	.topbar {
 		background: var(--topbar-bg);
 		backdrop-filter: blur(14px) saturate(140%);
@@ -48,6 +64,10 @@
 }
 
 @media screen and (min-width: 961px) {
+	:root {
+		--bg-position: center;
+	}
+
 	.shell {
 		gap: 16px;
 		padding: 0 16px;

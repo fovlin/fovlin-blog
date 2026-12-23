@@ -1,6 +1,9 @@
 :root {
   color-scheme: dark;
-  --bg: linear-gradient(#0000004c, #0000004c), url("./bg.webp") center / cover no-repeat fixed #0f0f0f;
+  --bg-color: #0f0f0f;
+  --bg-image: linear-gradient(#0000004c, #0000004c), url("./bg.webp");
+  --bg-position: 68% center;
+  --bg: var(--bg-color);
   --topbar-bg: #0f0f0fb8;
   --control-bg: #1f1f1feb;
   --surface: #1f1f1faf;
@@ -35,9 +38,26 @@ html {
 body {
   margin: 0;
   color: var(--text);
-  background: var(--bg);
+  background: var(--bg-color);
   font-family: var(--sans);
   line-height: 1.6;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--bg-color);
+  background-image: var(--bg-image);
+  background-position: var(--bg-position);
+  background-size: cover;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+@media (min-width: 961px) {
+  :root { --bg-position: center; }
 }
 
 ::selection { background: var(--selection-bg); }
@@ -322,7 +342,7 @@ html.js .loader {
   align-items: center;
   justify-content: center;
   gap: 12px;
-  background: var(--bg);
+  background: var(--bg-image) var(--bg-position) / cover no-repeat var(--bg-color);
   transition: opacity 0.45s ease;
 }
 
@@ -418,6 +438,7 @@ html.js.is-ready .loader {
 
 @media print {
   .site-header, .skip-link { display: none !important; }
+  body::before { display: none; }
   body { background: #ffffff; color: #1b1f24; }
   .hero, .links, .site-footer, .project-tile { background: none; border-color: #d0d0d0; }
   .hero h1 { color: #1b1f24; }
