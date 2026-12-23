@@ -55,6 +55,10 @@
     {
       "text": "MSI 微星主板 Linux 引导排障记录",
       "link": "/misc/msi-grub-uefi"
+    },
+    {
+      "text": "Linux 双显卡切换",
+      "link": "/misc/gpu-switching"
     }
   ]
 }
