@@ -11,6 +11,7 @@
   "sitemap": true,
   "logo": "/sufox.png",
   "favicon": "/sufox.png",
+  "theme_css": "theme.css",
   "appearance": "dark",
   "nav": [
     {

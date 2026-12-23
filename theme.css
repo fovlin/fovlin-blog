@@ -1,0 +1,49 @@
+:root {
+	--bg: linear-gradient(#0000004c, #0000004c), url("./bg.webp") center / cover no-repeat fixed #0f0f0f;
+	--bg-elev: light-dark(#efefefeb, #1f1f1feb);
+	--surface: light-dark(#efefefc7, #1f1f1faf);
+	--surface-2: light-dark(#f7f7f7c7, #cfcfcf1f);
+	--line: light-dark(#e8e8e8, #282828);
+	--line-strong: light-dark(#cfcfcf, #3f3f3f);
+	--ink: light-dark(#0f0f0f, #efefef);
+	--ink-2: light-dark(#3f3f3f, #cfcfcf);
+	--ink-3: light-dark(#6f6f6f, #8f8f8f);
+	--accent: #00488f;
+	--accent-text: light-dark(#0068cf, #4fafff);
+	--accent-hover: #003a73;
+	--on-accent: #ffffff;
+	--success: light-dark(#15803d, #4ade80);
+	--warning: light-dark(#b45309, #fbbf24);
+	--danger: light-dark(#b91c1c, #f87171);
+	--topbar-bg: light-dark(#ffffffd6, #0f0f0fb8);
+	--selection: light-dark(#00000024, #ffffff33);
+	--row-alt: light-dark(#0000000d, #ffffff0f);
+	--code-bg: var(--surface);
+	--code-block-border: var(--line-strong);
+	--font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+	--mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+	--radius-md: 12px;
+	--radius-sm: 12px;
+	--radius-xs: 12px;
+}
+
+@media screen {
+	.topbar {
+		background: var(--topbar-bg);
+		backdrop-filter: blur(14px) saturate(140%);
+	}
+
+	.page-menu,
+	.sidebar {
+		background: var(--bg-elev);
+		backdrop-filter: blur(14px) saturate(140%);
+	}
+
+	.content-grid {
+		padding: 24px 28px;
+		border: 1px solid var(--line);
+		border-radius: var(--radius-md);
+		background: var(--surface);
+		backdrop-filter: blur(3px);
+	}
+}
