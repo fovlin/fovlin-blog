@@ -1,6 +1,6 @@
 # 文档索引
 
-本站收录 Linux 与 Web 相关的技术文档。
+本站收录 Linux、Web 与杂项相关的技术文档和文章。
 
 ## 使用说明
 
@@ -22,5 +22,9 @@
 ### Web
 
 - [前端基础与网站部署](/notes/web/frontend-and-deploy)：HTML/CSS、Nginx 与反向代理。
+
+### 杂项
+
+- [MSI 微星主板 Linux 引导排障记录](/misc/msi-grub-uefi)：MSI 主板 UEFI 固件删除 GRUB 启动项的排查与解决。
 
 > 使用 [docs-go](https://github.com/fovlin/docs-go) 构建。

@@ -46,5 +46,15 @@
         }
       ]
     }
+  ],
+  "misc": [
+    {
+      "text": "杂项",
+      "link": "/misc"
+    },
+    {
+      "text": "MSI 微星主板 Linux 引导排障记录",
+      "link": "/misc/msi-grub-uefi"
+    }
   ]
 }

@@ -22,6 +22,11 @@
       "text": "文档",
       "link": "/notes/welcome",
       "active_match": "/notes"
+    },
+    {
+      "text": "杂项",
+      "link": "/misc",
+      "active_match": "/misc"
     }
   ],
   "social_links": [
