@@ -18,6 +18,8 @@ public/
 config/
   docs.json    site settings, nav, UI labels, outline
   sidebar.json the navigation tree
+theme/
+  theme.css    docs-go custom theme (theme_css)
 dist/          the generated site (git ignored)
 ```
 
