@@ -66,6 +66,8 @@
 	--letter-spacing-heading: -0.015em;
 	--letter-spacing-display: -0.03em;
 	--letter-spacing-caps: 0.06em;
+	
+	--main-pad-top: 16px;
 
 	--radius-md: 12px;
 	--radius-sm: 12px;
