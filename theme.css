@@ -33,8 +33,7 @@
 		backdrop-filter: blur(14px) saturate(140%);
 	}
 
-	.page-menu,
-	.sidebar {
+	.page-menu {
 		background: var(--bg-elev);
 		backdrop-filter: blur(14px) saturate(140%);
 	}
@@ -45,5 +44,43 @@
 		border-radius: var(--radius-md);
 		background: var(--surface);
 		backdrop-filter: blur(3px);
+	}
+}
+
+@media screen and (min-width: 961px) {
+	.shell {
+		gap: 16px;
+		padding: 0 16px;
+	}
+
+	.shell.no-sidebar {
+		padding: 0;
+	}
+
+	.sidebar {
+		top: calc(var(--topbar-h) + 16px);
+		height: calc(100vh - var(--topbar-h) - 32px);
+		margin: 16px 0;
+		padding: 18px 12px;
+		border: 1px solid var(--line);
+		border-radius: var(--radius-md);
+		background: var(--surface);
+		box-shadow: 0 12px 32px light-dark(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.28));
+		backdrop-filter: blur(3px);
+	}
+}
+
+@media screen and (max-width: 960px) {
+	.sidebar {
+		top: calc(var(--topbar-h) + 8px);
+		left: 8px;
+		width: min(320px, calc(100vw - 16px));
+		height: calc(100vh - var(--topbar-h) - 16px);
+		padding: 18px 12px;
+		border: 1px solid var(--line);
+		border-radius: var(--radius-md);
+		background: var(--bg-elev);
+		box-shadow: 0 12px 32px light-dark(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.28));
+		backdrop-filter: blur(14px) saturate(140%);
 	}
 }

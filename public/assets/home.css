@@ -69,7 +69,8 @@ a { color: inherit; }
   max-width: 1040px;
   margin: 0 auto;
   padding: 22px 28px;
-  border-bottom: 1px solid var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
   background: var(--topbar-bg);
   backdrop-filter: blur(14px) saturate(140%);
 }
