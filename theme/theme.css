@@ -93,7 +93,7 @@
 		box-sizing: border-box;
 		top: calc(var(--topbar-h) + var(--sidebar-inset));
 		left: var(--sidebar-inset);
-		width: min(320px, calc(100vw - var(--sidebar-inset) * 2));
+		width: min(320px, 100vw - var(--sidebar-inset) * 2);
 		height: calc(100vh - var(--topbar-h) - var(--sidebar-inset) * 2);
 		margin: 0;
 		background: var(--bg-elev);
