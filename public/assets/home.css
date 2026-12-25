@@ -93,20 +93,6 @@ body::before {
 
 a { color: inherit; }
 
-.skip-link {
-  position: fixed;
-  top: 12px;
-  left: 12px;
-  z-index: 20;
-  padding: 8px 14px;
-  border-radius: var(--radius-sm);
-  background: var(--accent);
-  color: var(--on-accent);
-  transform: translateY(-160%);
-  transition: transform 0.2s ease;
-}
-.skip-link:focus { transform: translateY(0); }
-
 .topbar {
   position: sticky;
   top: 0;
@@ -579,7 +565,7 @@ html.js.is-ready .loader {
 }
 
 @media print {
-  .topbar, .skip-link { display: none !important; }
+  .topbar { display: none !important; }
   body::before { display: none; }
   body { background: #ffffff; color: #1b1f24; }
   .hero, .links, .site-footer, .project-tile { background: none; border-color: #d0d0d0; }
